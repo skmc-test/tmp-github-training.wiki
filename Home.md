@@ -16,7 +16,7 @@ MIKE開発では、ブランチ戦略としてGitHub Flowを採用する予定�
 
 プルリクエスト承認後、mainブランへ取り込まれるという流れです。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/0-github-flow/flow.jpg)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/0-github-flow/flow.jpg)
 
 
 下記のリンクをもとにGitHub Flowがどんな流れなのかを確認してください。
@@ -73,7 +73,7 @@ VS Code：
 ショートカットキーは「F1」です。</br>
 コマンドパレットで「git」と入力します。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/1-clone/command-palette.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/1-clone/command-palette.png)
 
 2. `Git：クローン`を選択します。
 3. `GitHubから複製`を選択します。</br>
@@ -83,7 +83,7 @@ VS Code：
 
 VSCodeでは、クローンしたリポジトリを開くか尋ねられるため、`開く`をクリックすると便利です。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/1-clone/repo-open.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/1-clone/repo-open.png)
 
 以上でクローンが完了です。
 
@@ -121,11 +121,11 @@ VSCodeでブランチの作成手順2つを下記に記載します。
 
 （あるいは、コマンドパレットを表示し、`git create branch` と入力して、`Git: 分岐の作成`を選択します。）
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/2-branch/new-banch.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/2-branch/new-banch.png)
  
 2. ブランチ名を入力し、`Enter`を押します。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/2-branch/branch_name.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/2-branch/branch_name.png)
 
 ローカルリポジトリに新たなブランチが作成できました。
 
@@ -133,7 +133,7 @@ VSCodeでブランチの作成手順2つを下記に記載します。
 
 1. `Branchの発行`をクリックすることで、GitHub上（リモートブランチ）でもブランチが見れるようになります。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/2-branch/publish-branch.png)![](https://github.com/yokogawaelectric/training_github/wiki/images/2-branch/branch_list_github.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/2-branch/publish-branch.png)![](https://github.com/skmc-test/tmp-github-training/wiki/images/2-branch/branch_list_github.png)
 
 </br>
 
@@ -156,7 +156,7 @@ VS Code：
 
 2. ドロップダウンリストが表示され、ブランチの一覧が表示されます。切り替えたい（チェックアウトしたい）ブランチを選択します。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/2-branch/branch_list.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/2-branch/branch_list.png)
 
 </br>
 
@@ -164,7 +164,7 @@ VS Code：
 
 `フェッチ（Prune）`を試してみてください。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/2-branch/fetch-prune.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/2-branch/fetch-prune.png)
 
 [参考] https://www.curict.com/item/21/210b502.html
 
@@ -197,7 +197,7 @@ VS Code：
 
 変更・追加・削除したファイルがある場合、下記画像のように表示されています。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/3-commit/change.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/3-commit/change.png)
 
 </br>
 
@@ -220,7 +220,7 @@ VS Code：
 
 下記の画像だと、function1.txtはステージングしましたが、demo.txtはそのままという状態です。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/3-commit/staging.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/3-commit/staging.png)
 
 </br>
 
@@ -243,7 +243,7 @@ VS Code：
 
 コミットメッセージ入力後、`コミット`をクリックする。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/3-commit/commit.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/3-commit/commit.png)
 
 </br>
 
@@ -269,7 +269,7 @@ VS Code：
 
 プルを実施することで、mainブランチから最新の変更を取得します。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/4-push/pull.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/4-push/pull.png)
 
 VSCodeでは、`変更の同期`ボタンをクリックすることでも最新を取り込めます。
 
@@ -290,7 +290,7 @@ VS Code：
 1. マージしたい先のブランチへ移動する。
 2. ソース管理のメニューから`ブランチをマージ`をクリックする。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/4-push/merge.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/4-push/merge.png)
 
 3. マージ元のブランチ(main)を選択します。
 4. このとき、コンフリクトが発生することがあります。コンフリクトをしっかりと解消しましょう。
@@ -320,7 +320,7 @@ VSCodeでは、プッシュは簡単です。
 
 コミット後、`変更の同期`をクリックするのみです。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/4-push/douki.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/4-push/douki.png)
 
 VSCodeは、同期をすることで、プッシュとプルを実施してくれます。
 
@@ -350,13 +350,13 @@ VSCodeは、同期をすることで、プッシュとプルを実施してく�
 
 1. GitHub上のリポジトリで`Compare & pull request`をクリックし、プルリクエストを作成します。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/5-pullrequest/pull-request-button.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/5-pullrequest/pull-request-button.png)
 
 2. プルリクエスト作成画面が表示されます。Reviewer、Assigneesなどを設定します。
 
    プルリクエスト作成に当たり、コメントも追加できます。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/5-pullrequest/open-pull-request.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/5-pullrequest/open-pull-request.png)
 
 3. `Create pull request`をクリックします。
 
@@ -378,7 +378,7 @@ Reviewerに指定されたプルリクエストが作成されると、Reviewer�
 
 対象のプルリクエストを開くと、`Add your review`というボタンが表示されています。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/5-pullrequest/review-disp.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/5-pullrequest/review-disp.png)
 
 1. `Add your review`をクリックします。
 
@@ -403,7 +403,7 @@ Reviewerに指定されたプルリクエストが作成されると、Reviewer�
 
 下記の説明はプルリクエスト作成時、変更したコードがリポジトリの内容とコンフリクトが発生した場合の例です。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/6-conflict/happen-conflict.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/6-conflict/happen-conflict.png)
 
 少なくともこのタイミングでコンフリクトを解消することで、mainブランチは問題がない状態を保つことができます。
 
@@ -437,7 +437,7 @@ mainブランチではfunction-2と記述されており、コンフリクトが
 
 コメントのやり取りのイメージは下記。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/6-conflict/conflict-comment.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/6-conflict/conflict-comment.png)
 
 3. コンフリクトの修正
 
@@ -460,6 +460,6 @@ function-2
 
 修正後コンフリクトがなければ、マージすることが出来るようになります。
 
-![](https://github.com/yokogawaelectric/training_github/wiki/images/6-conflict/resolve-conflict.png)
+![](https://github.com/skmc-test/tmp-github-training/wiki/images/6-conflict/resolve-conflict.png)
 
 
